@@ -1,0 +1,29 @@
+form {
+    background-color: slategray;
+    width: 800px;
+    border-color: lightsteelblue;
+    font-size: 12px;
+    font-family: 'Comic Sans MS';
+}
+
+legend::first-letter {
+    background-color: rgb(249, 106, 27);
+    font-size: 20px;
+}
+
+input:focus {
+    background-color: lightgreen;
+}
+
+textarea:hover:focus {
+    background-color: lightblue;
+}
+
+input[type="radio"]:disabled {
+    background-color: grey;
+}
+
+input[type="submit"]:active {
+    background-color: green;
+    color: white;
+}
