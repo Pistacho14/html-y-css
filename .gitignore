@@ -1,0 +1,24 @@
+# Archivos del sistema
+.DS_Store
+Thumbs.db
+
+# VS Code
+.vscode/
+*.code-workspace
+
+# Dependencias (si usas npm para utilidades como tailwind o parcel)
+node_modules/
+
+# Salidas de build (si usas herramientas de compilación)
+dist/
+build/
+
+# Archivos temporales
+*.log
+*.tmp
+*.cache
+*.bak
+
+# dotenv (si llegaras a manejar claves)
+.env
+.env.*
