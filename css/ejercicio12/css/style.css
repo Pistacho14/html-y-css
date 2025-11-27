@@ -1,0 +1,33 @@
+@font-face {
+    font-family: Fira;
+    src: url(../fonts/FiraSansOT-Light.otf);
+}
+
+.titulo2{
+    color: green;
+    text-shadow: 2px 2px grey;
+
+}
+
+.titulo3{
+    text-shadow: 3px 3px 15px red, 3px 3px black;
+}
+
+.titulo4{
+    text-shadow: -4px -4px 5px red, 2px 4px 5px blue;
+}
+
+.titulo5{
+    color: lightgray;
+    text-shadow: 1px 1px black, -1px -1px black;
+}
+
+.titulo6{
+    color: grey;
+    text-shadow: 2px 2px lightgray, -2px -2px black;
+}
+
+.titulo7{
+    color:lightgray;
+    text-shadow: 1px 1px black;
+}
